@@ -1,5 +1,39 @@
-# 💫 About Me:
-<br>I am currently working on<br>Building data architecture and governance foundations   (integration/data platforms), plus Knowledge Graph + GraphRAG use cases (ontology, SHACL, SPARQL) and Databricks/Delta pipelines.<br><br>I am looking to collaborate on<br>Knowledge Graph / GraphRAG projects (manufacturing, supply chain, compliance), Data Mesh / data product operating models, Ontology Modeling and AI governance + trustworthy AI implementations.<br><br>I am looking for help with<br>Best practices for scaling KG in production (reasoning, SHACL validation, lineage), evaluation methods for GraphRAG (hallucination reduction + factuality),AI governance and reference architectures for enterprise rollouts.<br><br>I am currently learning<br>Multi-agent workflows, advanced GraphRAG patterns, ISO/IEC 42001 practical implementation, and deeper domain knowledge in supply chain & manufacturing operations.<br><br>Ask me about<br>Data architecture (Azure/Databricks), Data Mesh + governance, Collibra/data cataloging, Knowledge Graph modeling (TBox/ABox, OWL, SHACL), SPARQL query design, and building “trustworthy” RAG systems.<br><br>Fun Fact<br>I balance hardcore data/graph engineering with spiritual practice—morning meditation   are my daily “system reboot.”
+<h1>💫 About Me:</h1>
+
+<p>🚀 <strong>I am currently working on</strong><br>
+Building data architecture and governance foundations (integration &amp; data platforms), along with
+<strong>Knowledge Graph + GraphRAG</strong> use cases (Ontology, SHACL, SPARQL) and
+<strong>Databricks/Delta</strong> pipelines.
+</p>
+
+<p>🤝 <strong>I am looking to collaborate on</strong><br>
+<strong>Knowledge Graph / GraphRAG</strong> projects in manufacturing, supply chain, and compliance — plus
+<strong>Data Mesh</strong>, data product operating models, <strong>ontology modeling</strong>, and
+<strong>AI governance / trustworthy AI</strong> implementations.
+</p>
+
+<p>🧩 <strong>I am looking for help with</strong><br>
+Scaling Knowledge Graphs in production (reasoning, SHACL validation, lineage),
+<strong>GraphRAG evaluation</strong> (hallucination reduction + factuality),
+<strong>AI governance</strong>, and enterprise-grade reference architectures.
+</p>
+
+<p>📚 <strong>I am currently learning</strong><br>
+Multi-agent workflows, advanced GraphRAG patterns, practical <strong>ISO/IEC 42001</strong> implementation,
+and deeper domain knowledge in supply chain &amp; manufacturing operations.
+</p>
+
+<p>💬 <strong>Ask me about</strong><br>
+Data architecture (Azure/Databricks), Data Mesh &amp; governance, Collibra/data cataloging,
+Knowledge Graph modeling (TBox/ABox, OWL, SHACL), SPARQL query design, and building
+<strong>trustworthy RAG</strong> systems.
+</p>
+
+<p>✨ <strong>Fun Fact</strong><br>
+I balance hardcore data/graph engineering with spiritual practice — morning meditation is my daily
+“system reboot.”
+</p>
+
 
 
 # 💻 Tech Stack:
