@@ -46,4 +46,10 @@ I balance hardcore data/graph engineering with spiritual practice — morning me
 ---
 [![](https://visitcount.itsvg.in/api?id=2rajgupta&icon=0&color=0)](https://visitcount.itsvg.in)
 
+
+<head>
+<title>Example.com homepage</title>
+<meta name="google-site-verification" content="google9d733175e58e1b82.html" />
+</head>
+
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
